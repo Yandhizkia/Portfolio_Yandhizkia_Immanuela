@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Web, mobile, networking, and game development projects by Yandhizkia Immanuela.">
+  <meta name="theme-color" content="#f7f8f7">
+  <title>Projects | Yandhizkia Immanuela</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script defer src="js/data.js"></script>
+  <script defer src="js/common.js"></script>
+  <script defer src="js/projects.js"></script>
+</head>
+<body data-page="projects">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="Yandhizkia home"><span class="brand-mark">YI</span><span>Yandhizkia<span class="brand-period">.</span></span></a>
+    <button class="nav-toggle" data-nav-toggle aria-expanded="false" aria-label="Open navigation"><span></span><span></span></button>
+    <nav class="site-nav" data-nav aria-label="Main navigation"><a data-nav-link="home" href="index.html">Home</a><a data-nav-link="projects" href="projects.html">Projects <span class="nav-count">07</span></a><a data-nav-link="about" href="about.html">About</a><a class="nav-contact" data-email href="mailto:yandhizkiai@gmail.com">Contact ↗</a></nav>
+  </div></header>
+  <main id="main">
+    <section class="page-hero section-space"><div class="container page-hero-inner" data-reveal>
+      <p class="eyebrow">PROJECT ARCHIVE · 7 PROJECTS</p>
+      <h1>Projects and learning experiences</h1>
+      <p class="page-lede">A collection of academic and individual projects across web development, mobile applications, networking, and games. Use the filters to find projects by area or technology.</p>
+      <div class="project-page-legend"><span><i class="legend-dot legend-web"></i> Web</span><span><i class="legend-dot legend-game"></i> Game Development</span><span><i class="legend-dot legend-other"></i> Mobile &amp; Systems</span></div>
+    </div></section>
+    <section class="section section-tinted projects-archive"><div class="container">
+      <div class="archive-toolbar" data-reveal>
+        <div class="track-filter"><span class="small-label">Portfolio focus</span><div class="filter-row" role="group" aria-label="Filter by portfolio focus"><button class="filter-chip is-selected" data-project-track="all" aria-pressed="true">All</button><button class="filter-chip" data-project-track="web" aria-pressed="false">Web Development</button><button class="filter-chip" data-project-track="gamedev" aria-pressed="false">Game Development</button></div></div>
+        <label class="search-field"><span aria-hidden="true">⌕</span><span class="sr-only">Search projects</span><input data-project-search type="search" placeholder="Search projects or technologies…" autocomplete="off"></label>
+      </div>
+      <div class="filter-row category-filters" role="group" aria-label="Filter by category" data-reveal>
+        <button class="filter-chip is-selected" data-filter="all" aria-pressed="true">All projects</button><button class="filter-chip" data-filter="web" aria-pressed="false">Web</button><button class="filter-chip" data-filter="mobile" aria-pressed="false">Mobile</button><button class="filter-chip" data-filter="game" aria-pressed="false">GameDev</button><button class="filter-chip" data-filter="systems" aria-pressed="false">Systems</button>
+      </div>
+      <div class="archive-result-line"><span data-project-count>7 projects</span><span>Open a card to view details</span></div>
+      <div class="project-grid project-grid--catalog" data-project-grid aria-live="polite"></div>
+      <div class="archive-note"><span class="note-mark">i</span><p>For group projects, each detail page separates my own contribution from the work completed by teammates.</p></div>
+    </div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand" href="index.html"><span class="brand-mark">YI</span><span>Yandhizkia<span class="brand-period">.</span></span></a><span>Built with HTML, CSS, and JavaScript.</span><span>© <span data-current-year></span> Yandhizkia Immanuela</span></div></footer>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of Yandhizkia Immanuela, an Informatics Engineering student interested in web and game development.">
+  <meta name="theme-color" content="#f7f8f7">
+  <title>Yandhizkia Immanuela | Developer Portfolio</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script defer src="js/data.js"></script>
+  <script defer src="js/common.js"></script>
+  <script defer src="js/home.js"></script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Yandhizkia home"><span class="brand-mark">YI</span><span>Yandhizkia<span class="brand-period">.</span></span></a>
+      <button class="nav-toggle" data-nav-toggle aria-expanded="false" aria-label="Open navigation"><span></span><span></span></button>
+      <nav class="site-nav" data-nav aria-label="Main navigation">
+        <a data-nav-link="home" href="index.html">Home</a>
+        <a data-nav-link="projects" href="projects.html">Projects <span class="nav-count">07</span></a>
+        <a data-nav-link="about" href="about.html">About</a>
+        <a class="nav-contact" data-email href="mailto:yandhizkiai@gmail.com">Contact ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero-section section-space">
+      <div class="container hero-grid">
+        <div class="hero-copy" data-reveal>
+          <p class="eyebrow"><span class="status-dot"></span> INFORMATICS ENGINEERING STUDENT</p>
+          <h1>Hi, I'm Yandhizkia.</h1>
+          <h2 class="hero-role">Front-End &amp; Back-End Developer</h2>
+          <p class="hero-lede">Computer Science student at Tarumanagara University with academic project experience in web development. Familiar with frontend and backend technologies, database integration, and collaborative software development.</p>
+          <div class="hero-actions">
+            <a class="button button--primary" href="projects.html">View Projects</a>
+            <a class="button button--secondary" href="about.html">About Me</a>
+            <a class="button button--text" data-cv-link href="assets/Yandhizkia-CV-English.pdf" download>Download CV ↓</a>
+          </div>
+          <p class="hero-footnote">Based in Tangerang, Banten, Indonesia</p>
+        </div>
+        <aside class="profile-card" data-reveal aria-label="Profile summary">
+          <div class="profile-card-top"><span class="small-label">CURRENT INTERESTS</span><span class="status-label"><span class="status-dot"></span> Internship preparation</span></div>
+          <div class="monogram">YI<span>.</span></div>
+          <div class="profile-info"><span class="small-label">EDUCATION</span><strong>Tarumanagara University</strong><span>Bachelor of Informatics Engineering</span></div>
+          <div class="profile-info"><span class="small-label">EXPLORING</span><strong>Web Development</strong><span>Front-End · Back-End</span></div>
+          <div class="profile-info"><span class="small-label">ALSO INTERESTED IN</span><strong>Game Development</strong><span>Unity · Game Systems</span></div>
+        </aside>
+      </div>
+      <div class="container stats-strip" data-reveal>
+        <div class="stat-item"><strong>07</strong><span>Projects</span></div>
+        <div class="stat-item"><strong>2</strong><span>Main interests</span></div>
+        <div class="stat-item"><strong>3.53</strong><span>GPA / 4.00</span></div>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="work">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <div><p class="eyebrow">SELECTED PROJECTS</p><h2>Projects I'm highlighting</h2></div>
+          <a class="text-link" href="projects.html">View all projects →</a>
+        </div>
+        <div class="focus-control-row" data-reveal>
+          <div><span class="small-label">Choose a portfolio focus</span><p class="focus-helper">The featured projects change based on the selected area.</p></div>
+          <div class="segmented-control" role="group" aria-label="Select portfolio focus">
+            <button type="button" data-focus-choice="web" aria-pressed="true">Web Development</button>
+            <button type="button" data-focus-choice="gamedev" aria-pressed="false">Game Development</button>
+          </div>
+        </div>
+        <div class="focus-intro"><h3 data-focus-title>Web Development</h3><p data-focus-copy>Projects related to building websites and backend functionality.</p></div>
+        <div class="project-grid project-grid--featured" data-featured-projects aria-live="polite"></div>
+        <div class="section-bottom-cta"><a class="button button--secondary" data-focus-all-link href="projects.html?focus=web">View projects in this area →</a></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container intro-band" data-reveal>
+        <div class="intro-band-content"><p class="eyebrow">A NOTE ABOUT MY WORK</p><h2>Clear work, clear contribution.</h2><p>I want each project to show what it does, which tools were used, and what I personally contributed. For group projects, I try to distinguish my work from the work completed by teammates.</p><a class="text-link" href="about.html">More about me →</a></div>
+      </div>
+    </section>
+
+    <section class="contact-section">
+      <div class="container contact-panel" data-reveal>
+        <div><p class="eyebrow">CONTACT</p><h2>Let's connect.</h2><p>Open to internship opportunities and conversations about web development, games, and technology.</p></div>
+        <div class="contact-action-group"><a class="button button--light" data-email href="mailto:yandhizkiai@gmail.com">Email me ↗</a><div class="contact-socials"><a data-github-link href="https://github.com/Yandhizkia">GitHub ↗</a><a data-linkedin-link href="https://www.linkedin.com/in/yandhizkia-immanuela-9161b6447/">LinkedIn ↗</a></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand" href="index.html"><span class="brand-mark">YI</span><span>Yandhizkia<span class="brand-period">.</span></span></a><span>Built with HTML, CSS, and JavaScript.</span><span>© <span data-current-year></span> Yandhizkia Immanuela</span></div></footer>
+</body>
+</html>
