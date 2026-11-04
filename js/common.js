@@ -60,7 +60,7 @@
     }
     node.href = config.cvUrl;
     if (node.hasAttribute("download")) {
-      node.setAttribute("download", "Yandhizkia-CV-English.pdf");
+      node.setAttribute("download", "CV ATS Yandhizkia Immanuela.pdf");
       node.removeAttribute("target");
     } else {
       node.setAttribute("target", "_blank");

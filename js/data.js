@@ -517,7 +517,7 @@ window.PORTFOLIO_CONFIG = {
   location: "Tangerang, Banten, Indonesia",
   github: "https://github.com/Yandhizkia",
   linkedin: "https://www.linkedin.com/in/yandhizkia-immanuela-9161b6447/",
-  cvUrl: "assets/Yandhizkia-CV-English.pdf",
+  cvUrl: "assets/CV ATS Yandhizkia Immanuela.pdf",
   university: "Tarumanagara University",
   degree: "Bachelor of Informatics Engineering",
   gpa: "3.53/4.00",
