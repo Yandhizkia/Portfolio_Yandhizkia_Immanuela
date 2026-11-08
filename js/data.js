@@ -1,7 +1,3 @@
-/*
- * Portfolio content. Keep project descriptions limited to work that can be explained
- * and supported. Update links and media fields when available.
- */
 window.PORTFOLIO_PROJECTS = [
   {
     id: "tiketapasaja",
@@ -374,22 +370,27 @@ window.PORTFOLIO_PROJECTS = [
     repositories: [],
     demo: "",
     video: "https://youtu.be/qU-vvQIPFhc",
-    cover: "assets/projects/platformer-2d/.png",
+    cover: "assets/projects/platformer-2d/cover_project_platformer2d.png",
     gallery: [
       {
-        src: "assets/projects/platformer-2d/gallery/.png",
-        alt: "",
-        caption: "",
+        src: "assets/projects/platformer-2d/gallery/level_design_layer_1.png",
+        alt: "Level Design First Layer",
+        caption: "Level Design First Layer",
       },
       {
-        src: "assets/projects/platformer-2d/gallery/.png",
-        alt: "",
-        caption: "",
+        src: "assets/projects/platformer-2d/gallery/level_design_layer_2.png",
+        alt: "Level Design Second Layer",
+        caption: "Level Design Second Layer",
       },
       {
-        src: "assets/projects/platformer-2d/gallery/.png",
-        alt: "",
-        caption: "",
+        src: "assets/projects/platformer-2d/gallery/platformer_gameplay_layer_1.png",
+        alt: "2D Platformer Gameplay (First Layer)",
+        caption: "2D Platformer Gameplay (First Layer)",
+      },
+      {
+        src: "assets/projects/platformer-2d/gallery/platformer_gameplay_layer_2.png",
+        alt: "2D Platformer Gameplay (Second Layer)",
+        caption: "2D Platformer Gameplay (Second Layer)",
       },
     ],
     screenshot: "",
@@ -427,22 +428,22 @@ window.PORTFOLIO_PROJECTS = [
     repositories: [],
     demo: "",
     video: "",
-    cover: "assets/projects/zombie-bunker/.png",
+    cover: "assets/projects/zombie-bunker/cover_project_vr.png",
     gallery: [
       {
-        src: "assets/projects/zombie-bunker/gallery/.png",
-        alt: "",
-        caption: "",
+        src: "assets/projects/zombie-bunker/gallery/level_design_vr.png",
+        alt: "Level Design Zombie Bunker",
+        caption: "Level Design Zombie Bunker",
       },
       {
-        src: "assets/projects/zombie-bunker/gallery/.png",
-        alt: "",
-        caption: "",
+        src: "assets/projects/zombie-bunker/gallery/zombie_spawn_points.png",
+        alt: "Zombie Spawn Points",
+        caption: "Zombie Spawn Points",
       },
       {
-        src: "assets/projects/zombie-bunker/gallery/.png",
-        alt: "",
-        caption: "",
+        src: "assets/projects/zombie-bunker/gallery/zombie_bunker_gameplay.jpeg",
+        alt: "Zombie Bunker Gameplay",
+        caption: "Zombie Bunker Gameplay",
       },
     ],
     screenshot: "",
@@ -456,7 +457,7 @@ window.PORTFOLIO_PROJECTS = [
     track: "gamedev",
     kind: "environment",
     year: "2025",
-    format: "Midterm project · individual Unity recreation",
+    format: "Midterm project · Individual Unity recreation",
     summary:
       "A Unity recreation of the Coven map from a room-escape field study, built from sketches made after the experience.",
     cardText:
@@ -466,7 +467,7 @@ window.PORTFOLIO_PROJECTS = [
     role: "Created the Unity environment based on observations and paper sketches made after the room-escape session.",
     contribution:
       "Used Unity ProBuilder to model the main environment elements, including walls, floors, tables, and other structures. Some additional assets and textures were found through search results and asset libraries such as Sketchfab and the Unity Asset Store.",
-    stack: ["Unity", "ProBuilder"],
+    stack: ["Unity 6.0", "ProBuilder"],
     features: [
       "Room layout reconstructed from memory after the field-study session",
       "Walls, floors, tables, and other structural elements modeled with ProBuilder",
@@ -486,22 +487,37 @@ window.PORTFOLIO_PROJECTS = [
     ],
     demo: "",
     video: "",
-    cover: "assets/projects/pandora-coven/.png",
+    cover: "assets/projects/pandora-coven/cover_project_pandora.png",
     gallery: [
       {
-        src: "assets/projects/pandora-coven/gallery/.png",
-        alt: "",
-        caption: "",
+        src: "assets/projects/pandora-coven/gallery/start_room.png",
+        alt: "Start Room Design",
+        caption: "Start Room Design",
       },
       {
-        src: "assets/projects/pandora-coven/gallery/.png",
-        alt: "",
-        caption: "",
+        src: "assets/projects/pandora-coven/gallery/tarrot_card_and_dagger_room.png",
+        alt: "Tarrot Card and Dagger Room Design",
+        caption: "Tarrot Card and Dagger Room Design",
       },
       {
-        src: "assets/projects/pandora-coven/gallery/.png",
-        alt: "",
-        caption: "",
+        src: "assets/projects/pandora-coven/gallery/cauldron_room.png",
+        alt: "Cauldron Room Design",
+        caption: "Cauldron Room Design",
+      },
+      {
+        src: "assets/projects/pandora-coven/gallery/cauldron_room_2.png",
+        alt: "Cauldron Room Design (Cauldron Corner)",
+        caption: "Cauldron Room Design (Cauldron Corner)",
+      },
+      {
+        src: "assets/projects/pandora-coven/gallery/potion_and_dagger_room.png",
+        alt: "Potion Making and Dagger Room Design",
+        caption: "Potion Making and Dagger Room Design",
+      },
+      {
+        src: "assets/projects/pandora-coven/gallery/final_room.png",
+        alt: "Final Room Design",
+        caption: "Final Room Design",
       },
     ],
     screenshot: "",
@@ -519,7 +535,7 @@ window.PORTFOLIO_CONFIG = {
   linkedin: "https://www.linkedin.com/in/yandhizkia-immanuela-9161b6447/",
   cvUrl: "assets/CV ATS Yandhizkia Immanuela.pdf",
   university: "Tarumanagara University",
-  degree: "Bachelor of Informatics Engineering",
+  degree: "Bachelor of Computer Science (Informatics Engineering)",
   gpa: "3.53/4.00",
   studyPeriod: "2024–Present",
 };
